@@ -81714,3 +81714,56 @@ Call log:
 [2026-12-28 07:13:43] [INFO] SUMMARY: 0 created, 1 failed (of 1 requested)
 [2026-12-28 07:13:43] [INFO] Credentials saved to: account_credentials.txt
 [2026-12-28 07:13:43] [INFO] ============================================================
+[2026-12-28 18:07:51] [INFO] TensorPix Account Maker Bot — CroxyProxy Edition
+[2026-12-28 18:07:51] [INFO] Target accounts : 1
+[2026-12-28 18:07:51] [INFO] Password        : TpixAcc2026!
+[2026-12-28 18:07:51] [INFO] Register URL    : https://app.tensorpix.ai/register
+[2026-12-28 18:07:51] [INFO] Login URL       : https://app.tensorpix.ai/login
+[2026-12-28 18:07:51] [INFO] Credentials file: account_credentials.txt
+[2026-12-28 18:07:51] [INFO] Log file        : /home/runner/work/Account-Maker-Hourly/Account-Maker-Hourly/tensorpix_bot.log
+[2026-12-28 18:07:51] [INFO] ------------------------------------------------------------
+[2026-12-28 18:07:51] [INFO] Starting account 1 of 1
+[2026-12-28 18:07:51] [INFO] ============================================================
+[2026-12-28 18:07:51] [INFO] ACCOUNT 1 — creating temp email ...
+[2026-12-28 18:07:52] [INFO] Created inbox: kun0d4em@bobthebuidnns.opik.net  (id=41724edc-01ca-4400-9b00-0d4aed6eb51f)
+[2026-12-28 18:07:52] [INFO] CroxyProxy: navigating to https://www.croxyproxy.com
+[2026-12-28 18:07:55] [INFO] CroxyProxy: typing target URL into input bar
+[2026-12-28 18:07:56] [INFO] CroxyProxy: waiting 8s for proxied page to load ...
+[2026-12-28 18:08:04] [INFO] CroxyProxy: page ready (current URL fragment: https://199.71.214.121/register?__cpo=aHR0cHM6Ly9hcHAudGVuc29ycGl4LmFp)
+[2026-12-28 18:08:04] [INFO] Register attempt 1/3
+[2026-12-28 18:08:05] [INFO] Register: entered email
+[2026-12-28 18:08:05] [INFO] Register: entered password
+[2026-12-28 18:08:15] [ERROR] Register form error: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"Create account\")")
+
+[2026-12-28 18:08:15] [WARNING] Register attempt 1 failed
+[2026-12-28 18:08:15] [INFO] CroxyProxy: navigating to https://www.croxyproxy.com
+[2026-12-28 18:08:18] [INFO] CroxyProxy: typing target URL into input bar
+[2026-12-28 18:08:19] [INFO] CroxyProxy: waiting 8s for proxied page to load ...
+[2026-12-28 18:08:27] [INFO] CroxyProxy: page ready (current URL fragment: https://108.181.33.119/register?__cpo=aHR0cHM6Ly9hcHAudGVuc29ycGl4LmFp)
+[2026-12-28 18:08:29] [INFO] Register attempt 2/3
+[2026-12-28 18:08:29] [INFO] Register: entered email
+[2026-12-28 18:08:30] [INFO] Register: entered password
+[2026-12-28 18:08:40] [ERROR] Register form error: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"Create account\")")
+
+[2026-12-28 18:08:40] [WARNING] Register attempt 2 failed
+[2026-12-28 18:08:40] [INFO] CroxyProxy: navigating to https://www.croxyproxy.com
+[2026-12-28 18:08:43] [INFO] CroxyProxy: typing target URL into input bar
+[2026-12-28 18:08:44] [INFO] CroxyProxy: waiting 8s for proxied page to load ...
+[2026-12-28 18:08:52] [INFO] CroxyProxy: page ready (current URL fragment: https://108.181.32.73/register?__cpo=aHR0cHM6Ly9hcHAudGVuc29ycGl4LmFp)
+[2026-12-28 18:08:54] [INFO] Register attempt 3/3
+[2026-12-28 18:08:54] [INFO] Register: entered email
+[2026-12-28 18:08:55] [INFO] Register: entered password
+[2026-12-28 18:09:05] [ERROR] Register form error: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"Create account\")")
+
+[2026-12-28 18:09:05] [WARNING] Register attempt 3 failed
+[2026-12-28 18:09:05] [ERROR] ACCOUNT 1 — registration form submission failed
+[2026-12-28 18:09:05] [INFO] ============================================================
+[2026-12-28 18:09:05] [INFO] SUMMARY: 0 created, 1 failed (of 1 requested)
+[2026-12-28 18:09:05] [INFO] Credentials saved to: account_credentials.txt
+[2026-12-28 18:09:05] [INFO] ============================================================
